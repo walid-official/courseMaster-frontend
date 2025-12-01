@@ -1,0 +1,10 @@
+# Modules directory
+# This directory will contain feature modules:
+# - auth
+# - user
+# - course
+# - enrollment
+# - batch
+# - assignment
+# - quiz
+
